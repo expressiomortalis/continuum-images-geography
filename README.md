@@ -173,6 +173,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | GEO-2057-2.webp | Vivian Fuchs in 1958 | [Old photograph, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Sir_Vivian_Fuchs,_1958_(cropped).jpg) |
 | GEO-2060-1.webp | The submarine Nautilus | [USN official photo # 199068, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:USS_Nautilus_SSN-571_-underway.jpg) |
 | GEO-2060-2.webp | The Nautilus passing a bridge in New York | [ArnoldReinhold, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:GWBridgeUSSNautilus.agr.jpg) |
+| GEO-2060-3.webp | Hyman Rickover, who led the building of the ship | [US Navy, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Hyman_Rickover_inspecting_USS_Nautilus.jpg) |
 | GEO-2070-1.webp | Cities around the Pearl River in China, from space | [Adam Voiland, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:2014_NASA_Earth_Observatory_image_of_Pearl_River_Delta.jpg) |
 | GEO-2070-2.webp | New York, part of the first megalopolis | [King of Hearts, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_September_2016_panorama_1.jpg) |
 | GEO-2080-1.webp | Many layers of information on one digital map | [Jaknouse, Wikimedia Commons, CC BY 3.0](https://commons.wikimedia.org/wiki/File:Gislayers.jpg) |
